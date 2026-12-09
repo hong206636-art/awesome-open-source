@@ -75,6 +75,14 @@
 - [Shubhamsaboo/awesome-llm-apps](/Shubhamsaboo/awesome-llm-apps) — 可直接运行的 LLM 应用合集
 - [f/prompts.chat](/f/prompts.chat) — 提示词收藏与分享平台
 
+## Agent Skills 热门开源
+
+- [mattpocock/skills](/mattpocock/skills) — 真实工程用的小而可组合的 Agent Skills
+- [obra/superpowers](/obra/superpowers) — 智能体开发方法论：头脑风暴、计划、TDD、子智能体执行、完成前验证
+- [affaan-m/ECC](/affaan-m/ECC) — 智能体性能优化系统：Skills、记忆、安全、研究优先
+- [multica-ai/andrej-karpathy-skills](/multica-ai/andrej-karpathy-skills) — Karpathy 总结的 LLM 编程毛病与对策
+- [anthropics/skills](/anthropics/skills) — Anthropic 官方 Agent Skills 示例与规范
+
 ## 收录原则
 
 1. 热门且实用，能解决真实问题。
